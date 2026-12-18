@@ -28,6 +28,9 @@ return [
 
     'env' => env('APP_ENV', 'production'),
 
+    'api_access_key' => env('API_ACCESS_KEY'),
+    'pwd_key' => env('PWD_KEY'),
+
     /*
     |--------------------------------------------------------------------------
     | Application Debug Mode
