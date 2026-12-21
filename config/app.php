@@ -126,4 +126,8 @@ return [
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
     ],
 
+    'api_username' => env('API_USERNAME', ''),
+    'api_password' => env('API_PASSWORD', ''),
+    'api_secret_key' => env('API_SECRET_KEY', ''),
+
 ];
